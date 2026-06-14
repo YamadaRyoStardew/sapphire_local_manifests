@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote name="githu4" fetch="https://github.com" />
+    <remove-project name="LineageOS/android_hardware_qcom-caf_common" />
+
+    <project name="sm6225-sapphire/device_xiaomi_sapphire" path="device/xiaomi/sapphire" remote="githu4" revision="14.0" />
+    <project name="sm6225-sapphire/vendor_xiaomi_sapphire" path="vendor/xiaomi/sapphire" remote="githu4" revision="14" />
+    <project name="sm6225-sapphire/device_xiaomi_sapphire-kernel" path="device/xiaomi/sapphire-kernel" remote="githu4" revision="14" />
+    <project name="sm6225-sapphire/device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="github" revision="14" />
+    <project name="sm6225-sapphire/hardware_xiaomi" path="hardware/xiaomi" remote="githu4" revision="14" />
+
+    <project name="sm6225-sapphire/device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="githu4" revision="14" />
+    <project name="sm6225-sapphire/hardware_qcom-caf_common" path="hardware/qcom-caf/common" remote="githu4" revision="14" />
+    <project name="sm6225-sapphire/hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" remote="githu4" revision="14" />
+    <project name="sm6225-sapphire/hardware_qcom-caf_sm6225_dataipa" path="hardware/qcom-caf/sm6225/dataipa" remote="githu4" revision="14" />
+
+    <project name="sapphire-sm6225/hardware_qcom_display" path="hardware/qcom-caf/sm6225/display" remote="githu4" revision="14" />
+    <project name="sapphire-sm6225/hardware_qcom_media" path="hardware/qcom-caf/sm6225/media" remote="githu4" revision="14" />
+
+    <project name="sm6225-sapphire/hardware_qcom-caf_sm6225_audio_agm" path="hardware/qcom-caf/sm6225/audio/agm" remote="githu4" revision="14" />
+    <project name="sapphire-sm6225/vendor_qcom_opensource_arpal-lx" path="hardware/qcom-caf/sm6225/audio/pal" remote="githu4" revision="14" />
+    <project name="sapphire-sm6225/hardware_qcom_audio" path="hardware/qcom-caf/sm6225/audio/primary-hal" remote="githu4" revision="14" />
+
+</manifest>
